@@ -15,9 +15,9 @@ To obtain an established project such as moneymanagerex we would do the followin
 This will result in a copy of the remote repository downloaded to our machine. Files contained in the .git folder should not be touched as these files hold the git repository information maintained by Git/TortoiseGit for this project.
 
 ## Making changes to our copy of the project
-Any file within the project can now be modified accordingly.
-If we want to keep this change, we would use the TortoiseGit command: **commit..**
-We can continually keep making small changes and using **commit **to save these changes. We could end up having many changes that Git/TortoiseGit has kept track of. If we wanted to combine all these small changes to a single change we would do the following:
+Any file within the project can now be modified accordingly. If we want to keep this change, we would use the TortoiseGit command: **commit..**
+
+We can continually keep making small changes and using the **commit** command to save these changes. We could end up having many changes that Git/TortoiseGit has kept track of. If we wanted to combine all these small changes to a single change we would do the following:
 
 1. Use the command: **Git Show Log**
 2. Select the commit point that we made our first commit.
@@ -30,12 +30,12 @@ We can continually keep making small changes and using **commit **to save these 
 6. Now that we are happy with our completed work, we can submit these changes to the main project.
 
 ## Submitting our work to the main project.
-Most projects are write protected so we cannot directly push changes to the main project. To overcome this we need out own reference repository where we can push our changes to our reference repository. Within GitHub, we would use the GitHub command **Fork** to obtain our own copy of the reference repository. We could also create our own reference on our local machine.
+Most projects are write protected so we cannot directly push changes to the main project. To overcome this we need our own reference repository where we can **push** our changes to our reference repository. Within GitHub, we would use the GitHub command **Fork** to obtain our own copy of the reference repository. We could also create our own reference on our local machine.
 
 ## Creating our own local reference
 1. Create a separate folder on our machine with a .git extension
    * example: c:\mmex.git
-2. Selecting this folder within windows file explorer use the command: **Git Create repository here...**
+2. Selecting this folder within 'Windows File Explorer' use the command: **Git Create repository here...**
    * This will add all the reference files for a bare repository
 
 ## Setting up multiple references
