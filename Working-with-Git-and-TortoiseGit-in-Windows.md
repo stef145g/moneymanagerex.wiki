@@ -1,11 +1,11 @@
-In this topic we assume that you have installed Git and TortoiseGit.
+In this topic we assume that we have installed Git and TortoiseGit.
 
 ## Obtaining a Project Repository
 To obtain an established project such as moneymanagerex we would do the following:
 
 1. Create a folder that will hold the Git project
    * example: c:\mmex
-2. Selecting this folder within windows file explorer use the command: **Git Clone...**
+2. Selecting this folder within windows file explorer, use the command: **Git Clone...**
 3. In the dialog we provide:
    * The URL of the project
    * The directory of the project. This will be automatically be populated with the name of the project in your selected folder.
